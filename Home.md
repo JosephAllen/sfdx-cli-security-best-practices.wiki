@@ -1,4 +1,4 @@
-Welcome to the sfdx-cli-best-practices wiki!
+Welcome to the SFDC CLI Security Best Practices wiki!
 
 ## Mitigating Session Hijacking
 
