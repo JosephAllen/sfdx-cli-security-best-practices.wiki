@@ -9,12 +9,20 @@ Welcome to the SFDX CLI Security Best Practices wiki!
 
 ## Outline
 
+### Permission Sets
+
 - Create a `Salesforce CLI` perm set for the app
   - Assign Users to the permission Set
+
+### Connected Apps
 - Install the app
 - Click `Edit Policies`
 - `Permitted users` = `Admin approved users are pre-authorized`
 - Session Policies: High Assurance session required
   - Raise the session level to high assurance
 - Add the `Salesforce CLI` permission set to the App
--
+
+
+### Setup: Session Settings
+
+- `Lock sessions to the IP address from which they originated`
